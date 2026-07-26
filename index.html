@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Hammer & Anvil | Strategic Research</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        amber: { 500: '#f59e0b', 600: '#d97706' },
+                        slate: { 900: '#0f172a', 950: '#020617' }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { font-family: 'Inter', sans-serif; background-color: #020617; color: #e2e8f0; }
+        h1, h2, h3 { font-family: 'Cinzel', serif; }
+        .amber-text { color: #f59e0b; }
+    </style>
+</head>
+<body>
+    <nav class="fixed w-full z-50 bg-slate-950/90 backdrop-blur-md border-b border-amber-500/20 p-4">
+        <div class="max-w-6xl mx-auto flex justify-between items-center">
+            <span class="text-amber-500 font-bold tracking-widest uppercase">H&A Research</span>
+            <div class="hidden md:flex space-x-6 text-sm font-light">
+                <a href="#origin" class="hover:text-amber-500 transition">Origin</a>
+                <a href="#anvil" class="hover:text-amber-500 transition">The Anvil</a>
+                <a href="#hammer" class="hover:text-amber-500 transition">The Hammer</a>
+                <a href="#legacy" class="hover:text-amber-500 transition">Impact</a>
+                <a href="#team" class="hover:text-amber-500 transition">The Team</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="min-h-screen flex flex-col justify-center items-center text-center p-6 bg-gradient-to-b from-slate-900 to-slate-950">
+        <h1 class="text-5xl md:text-7xl mb-6 text-white tracking-tight">The Hammer & Anvil</h1>
+        <p class="max-w-2xl text-lg text-amber-500/80 mb-8 italic">"Tactical geometry that redefined the ancient world."</p>
+        <div class="h-1 w-24 bg-amber-500 rounded-full"></div>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-6 py-20 space-y-24">
+        <section id="origin" class="grid md:grid-cols-2 gap-12 items-center">
+            <div>
+                <h2 class="text-3xl text-amber-500 mb-6">Historical Foundation</h2>
+                <p class="mb-4">Pioneered by Alexander the Great, this maneuver moved warfare from chaotic brawls to a disciplined, combined-arms science.</p>
+                <p>By synchronizing infantry and elite cavalry, the Macedonian military created the world's most feared combat machine.</p>
+            </div>
+            <div class="border-l-4 border-amber-500 pl-6">
+                <h3 class="text-white mb-2">Defining Battles</h3>
+                <ul class="text-slate-400 space-y-1">
+                    <li>• Battle of Gaugamela (331 BCE)</li>
+                    <li>• Battle of Issus (333 BCE)</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="anvil">
+            <h2 class="text-3xl text-amber-500 mb-8 text-center">I. The Anvil: Infantry</h2>
+            <div class="bg-slate-900/50 p-8 rounded-xl border border-amber-500/30">
+                <p class="text-lg leading-relaxed">The phalanx acts as the immovable anchor. Utilizing 18-foot pikes (sarissas), they lock the enemy front in a rigid, impenetrable formation, forcing the opponent to commit fully to the center.</p>
+            </div>
+        </section>
+
+        <section id="hammer">
+            <h2 class="text-3xl text-amber-500 mb-8 text-center">II. The Hammer: Cavalry</h2>
+            <div class="bg-slate-900/50 p-8 rounded-xl border border-amber-500/30">
+                <p class="text-lg leading-relaxed">While the enemy is pinned, elite Companion Cavalry execute a wide, out-of-sight flanking maneuver. They strike with overwhelming speed and force directly into the enemy's vulnerable, exposed rear.</p>
+            </div>
+        </section>
+
+        <section id="legacy">
+            <h2 class="text-3xl text-amber-500 mb-8 text-center">Impact & Historical Legacy</h2>
+            <div class="text-center max-w-3xl mx-auto">
+                <p>This tactic proved that coordination and positioning far outweigh raw brute numbers. It established the standard for combined-arms warfare used in armies for centuries to follow.</p>
+            </div>
+        </section>
+
+        <section id="team" class="text-center bg-slate-900 p-12 rounded-2xl border border-amber-500/20">
+            <h2 class="text-3xl mb-8 text-white">Project Research Team</h2>
+            <div class="flex justify-center gap-12 text-2xl font-bold">
+                <span class="text-white border-b-2 border-amber-500 pb-1">Sabareesh</span>
+                <span class="text-amber-500">&</span>
+                <span class="text-white border-b-2 border-amber-500 pb-1">Adithya</span>
+            </div>
+        </section>
+    </main>
+
+    <footer class="py-12 text-center text-slate-600 border-t border-slate-900 text-sm">
+        &copy; 2026 Strategic Analysis Division. All rights reserved.
+    </footer>
+</body>
+</html>
